@@ -33,21 +33,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         setContent {
-            MainScreen { name ->
-                when (name) {
-                    "Поиск" -> {
-                        startActivity(
-                            Intent(this, SearchActivity::class.java)
-                        )
-                    }
-
-                    "Настройки" -> {
-                        startActivity(
-                            Intent(this, SettingsActivity::class.java)
-                        )
-                    }
-                }
-            }
+            PlaylistHost()
         }
     }
 }
